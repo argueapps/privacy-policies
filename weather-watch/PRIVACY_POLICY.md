@@ -81,4 +81,3 @@ We may update this Privacy Policy periodically to reflect changes in our feature
 If you have any questions, suggestions, or concerns regarding this Privacy Policy or WeatherWatch's data practices, please contact us at:
 
 * **Support Email:** `support@weatherwatch-extension.com` *(Replace with your developer email)*
-* **Repository / Issue Tracker:** [https://github.com/drarahimi/weather-watch](https://github.com/drarahimi/weather-watch)
