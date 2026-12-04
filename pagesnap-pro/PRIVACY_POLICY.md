@@ -75,4 +75,4 @@ If the way PageSnap Pro handles information changes, this policy will be updated
 
 ## Contact
 
-Questions about this policy or the extension can be raised on the project's issue tracker: [github.com/drarahimi/save-full-page/issues](https://github.com/drarahimi/save-full-page/issues).
+Questions about this policy or the extension can be raised developer email.
